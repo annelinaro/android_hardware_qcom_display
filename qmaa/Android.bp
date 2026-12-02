@@ -1,4 +1,8 @@
 soong_namespace {
+    imports: [
+        "kernel/motorola/sm8475",
+        "kernel/motorola/sm8475-modules",
+    ],
 }
 composer_srcs = ["*.cpp"]
 
